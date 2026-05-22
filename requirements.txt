@@ -1,0 +1,5 @@
+# Streamlit web UI
+streamlit==1.23.1
+
+# Keep dependency resolution compatible with the Python 3.7 environment used here.
+urllib3<2

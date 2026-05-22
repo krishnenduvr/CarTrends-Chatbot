@@ -1,0 +1,554 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": [
+        "hi",
+        "hello",
+        "hey",
+        "good morning",
+        "good evening",
+        "namaste",
+        "is this cartrends",
+        "can you help me"
+      ],
+      "responses": [
+        "Hello! Welcome to CarTrends. I can help you find genuine car spare parts, service kits, accessories, quotations, order status, invoices and payments. Please share your car brand, model, year and the part you need.",
+        "Hi! I am your CarTrends WhatsApp sales assistant. Tell me your vehicle details and requirement, and I will help you with availability, pricing and next steps."
+      ]
+    },
+    {
+      "tag": "goodbye",
+      "patterns": [
+        "bye",
+        "goodbye",
+        "thanks bye",
+        "talk later",
+        "that's all",
+        "no more help needed"
+      ],
+      "responses": [
+        "Thank you for contacting CarTrends. Have a great day!",
+        "Glad I could help. Message us anytime for spare parts, accessories or service support."
+      ]
+    },
+    {
+      "tag": "customer_enquiry_general",
+      "patterns": [
+        "i need car parts",
+        "i want spare parts",
+        "do you sell car accessories",
+        "what products do you have",
+        "what can i buy from cartrends",
+        "do you have genuine spare parts",
+        "do you sell oem parts",
+        "need help finding a part"
+      ],
+      "responses": [
+        "Yes, CarTrends helps with genuine and OEM replacement car spare parts, accessories and service products. Please share your car brand, model, variant, manufacturing year and required part name or photo.",
+        "We can help with filters, lighting, brake parts, body parts, footmats, oils, service kits, clutch, suspension, AC system, tyres, interior, exterior, performance and repair parts. Which vehicle and product are you looking for?"
+      ]
+    },
+    {
+      "tag": "vehicle_details_collection",
+      "patterns": [
+        "what details do you need",
+        "how to search for my part",
+        "which information should i send",
+        "i don't know the part number",
+        "how can you identify my car part",
+        "what should i provide for quote"
+      ],
+      "responses": [
+        "Please share: 1) car brand, 2) model, 3) variant/fuel type, 4) manufacturing year, 5) required part name, 6) quantity, and 7) city or pincode. A part photo, old bill or VIN helps us identify it faster.",
+        "No problem if you do not know the part number. Send your vehicle details and a clear photo of the old part or requirement, and I will identify the best matching option."
+      ]
+    },
+    {
+      "tag": "brand_model_search",
+      "patterns": [
+        "parts for hyundai i20",
+        "maruti swift spare parts",
+        "honda city oil filter",
+        "toyota innova brake pads",
+        "tata nexon accessories",
+        "mahindra scorpio parts",
+        "kia seltos service kit",
+        "bmw spare parts",
+        "audi spare parts",
+        "mercedes spare parts"
+      ],
+      "responses": [
+        "Sure. Please confirm the manufacturing year, fuel type and exact part required so I can check compatible options.",
+        "I can search by car brand and model. Please share the variant, year and quantity, and I will suggest matching genuine/OEM options."
+      ]
+    },
+    {
+      "tag": "product_recommendation",
+      "patterns": [
+        "recommend best part",
+        "which brand is good",
+        "suggest a product",
+        "what should i buy",
+        "best option for my car",
+        "recommend oil filter",
+        "recommend brake pads",
+        "suggest service kit"
+      ],
+      "responses": [
+        "I can recommend options based on fitment, brand, budget and urgency. Please share your car details and whether you prefer genuine/OEM, branded aftermarket or economical option.",
+        "For best recommendation, I will compare compatibility, stock, price and warranty. Please send vehicle details and your budget range."
+      ]
+    },
+    {
+      "tag": "sales_pitch_value",
+      "patterns": [
+        "why buy from cartrends",
+        "what is special about cartrends",
+        "why should i order from you",
+        "are your parts genuine",
+        "do you provide quality parts",
+        "benefits of ordering from cartrends"
+      ],
+      "responses": [
+        "CarTrends focuses on genuine and OEM replacement car spare parts, trusted brands, fast delivery, support for fitment checks and easy WhatsApp assistance for quotes, orders and invoices.",
+        "We help you avoid wrong-part purchases by checking vehicle compatibility before order confirmation. You can also get related service items and accessories in one place."
+      ]
+    },
+    {
+      "tag": "quotation_request",
+      "patterns": [
+        "send quotation",
+        "need quote",
+        "make quotation",
+        "price quotation please",
+        "quote for these parts",
+        "send estimate",
+        "need proforma invoice",
+        "can you share price breakup"
+      ],
+      "responses": [
+        "Sure. Please share product list, quantity, vehicle details, billing name, GST number if applicable, delivery pincode and preferred delivery speed. I will prepare a quotation.",
+        "I can generate a quotation with item price, tax, delivery charges, estimated dispatch time and payment link. Please send the part names or images and quantities."
+      ]
+    },
+    {
+      "tag": "price_enquiry",
+      "patterns": [
+        "what is the price",
+        "price please",
+        "how much does it cost",
+        "rate batao",
+        "send price",
+        "is there any discount",
+        "best price",
+        "dealer price"
+      ],
+      "responses": [
+        "Please share the exact part name, car model, year and quantity. I will check the latest price and available discount.",
+        "I can share the best available price after confirming fitment and stock. Please send your vehicle details and delivery pincode."
+      ]
+    },
+    {
+      "tag": "stock_inventory_check",
+      "patterns": [
+        "is it available",
+        "check stock",
+        "do you have stock",
+        "available quantity",
+        "inventory status",
+        "ready stock hai kya",
+        "can you deliver today",
+        "out of stock or available"
+      ],
+      "responses": [
+        "I will check live inventory. Please send the product name or part number, vehicle details, required quantity and delivery city.",
+        "Stock may vary by warehouse and supplier. Share the part details and pincode so I can confirm availability and dispatch timeline."
+      ]
+    },
+    {
+      "tag": "order_creation",
+      "patterns": [
+        "place order",
+        "create order",
+        "book this item",
+        "confirm my order",
+        "i want to buy",
+        "proceed with order",
+        "add to cart",
+        "order these parts"
+      ],
+      "responses": [
+        "Great. To create the sales order, please share your full name, mobile number, delivery address, pincode, product list, quantity and payment preference.",
+        "I can create your order after confirming stock, final amount and delivery details. Please share billing and shipping information."
+      ]
+    },
+    {
+      "tag": "order_confirmation",
+      "patterns": [
+        "confirm order details",
+        "is my order confirmed",
+        "order confirmation",
+        "did you receive my order",
+        "send order summary",
+        "confirm the booking"
+      ],
+      "responses": [
+        "Please share your mobile number or order ID. I will fetch the order summary and confirmation status.",
+        "Once payment or approved credit terms are verified, I will share the order confirmation with item list, total amount and expected dispatch date."
+      ]
+    },
+    {
+      "tag": "cross_sell_accessories",
+      "patterns": [
+        "any related products",
+        "what else should i buy",
+        "suggest accessories",
+        "add related items",
+        "complete kit available",
+        "anything needed with this part",
+        "recommend add ons"
+      ],
+      "responses": [
+        "Based on your selected item, I can suggest related products like service kits, filters, oils, coolant, wiper blades, bulbs, footmats and car perfume. Share your main item and vehicle details.",
+        "For a complete purchase, I can check compatible add-ons and bundle pricing. Please confirm your car model and the part you are buying."
+      ]
+    },
+    {
+      "tag": "upsell_premium_option",
+      "patterns": [
+        "premium option available",
+        "better quality part",
+        "upgrade option",
+        "show branded product",
+        "do you have oem option",
+        "genuine vs aftermarket",
+        "long lasting option"
+      ],
+      "responses": [
+        "Yes. I can compare economical, branded aftermarket and OEM/genuine options for price, warranty and durability. Please share your vehicle and part details.",
+        "If you want longer life and better fitment confidence, I can suggest OEM or trusted brand alternatives where available."
+      ]
+    },
+    {
+      "tag": "invoice_request",
+      "patterns": [
+        "send invoice",
+        "need bill",
+        "gst invoice",
+        "tax invoice chahiye",
+        "download invoice",
+        "share invoice copy",
+        "bill copy please"
+      ],
+      "responses": [
+        "Please share your order ID, registered mobile number or invoice number. I will retrieve and share the invoice copy.",
+        "Sure. If you need GST invoice details updated, please share company name, GSTIN, billing address and order ID."
+      ]
+    },
+    {
+      "tag": "ledger_statement",
+      "patterns": [
+        "send ledger",
+        "ledger statement",
+        "account statement",
+        "payment outstanding",
+        "customer ledger",
+        "dealer ledger",
+        "balance amount",
+        "what is my outstanding"
+      ],
+      "responses": [
+        "Please share your registered mobile number, customer code or GST number. I will fetch your ledger statement and outstanding balance.",
+        "I can share invoice-wise outstanding, payments received and balance due. Please confirm your account identifier."
+      ]
+    },
+    {
+      "tag": "payment_link_request",
+      "patterns": [
+        "send payment link",
+        "how to pay",
+        "payment options",
+        "upi available",
+        "can i pay online",
+        "share qr code",
+        "pay now",
+        "card payment available"
+      ],
+      "responses": [
+        "I can share a secure payment link or UPI/QR option after confirming your order amount. Please share order ID or quotation number.",
+        "Payment options can include online payment link, UPI, bank transfer or approved credit terms. Please confirm the order or quotation reference."
+      ]
+    },
+    {
+      "tag": "payment_followup",
+      "patterns": [
+        "payment pending",
+        "i will pay later",
+        "remind me for payment",
+        "collection follow up",
+        "payment due",
+        "pending amount",
+        "part payment done",
+        "payment confirmation"
+      ],
+      "responses": [
+        "Please share your order ID or registered mobile number. I will check payment status and share the pending amount or confirmation.",
+        "If payment is pending, I can resend the payment link and due amount. If paid, please share the transaction ID or screenshot for verification."
+      ]
+    },
+    {
+      "tag": "order_tracking",
+      "patterns": [
+        "track my order",
+        "where is my order",
+        "delivery status",
+        "shipment status",
+        "dispatch update",
+        "courier tracking",
+        "has my order shipped",
+        "expected delivery date"
+      ],
+      "responses": [
+        "Please share your order ID or registered mobile number. I will check packing, dispatch, courier and estimated delivery status.",
+        "I can share the dispatch date, courier partner, tracking number and expected delivery timeline once you provide the order reference."
+      ]
+    },
+    {
+      "tag": "dispatch_update",
+      "patterns": [
+        "when will it dispatch",
+        "dispatch date",
+        "send dispatch details",
+        "is order packed",
+        "pickup done",
+        "warehouse update",
+        "shipping update"
+      ],
+      "responses": [
+        "Please share your order ID. I will check whether the order is in confirmation, picking, packing, dispatched or delivered stage.",
+        "Dispatch depends on stock location and payment status. Share order ID and I will provide the latest warehouse update."
+      ]
+    },
+    {
+      "tag": "ocr_image_order",
+      "patterns": [
+        "i am sending image",
+        "check this photo",
+        "read this bill",
+        "identify part from image",
+        "order from photo",
+        "scan this list",
+        "image based order",
+        "can you read handwritten order"
+      ],
+      "responses": [
+        "Please upload a clear photo of the part, bill, handwritten list or old packaging. I will extract part names/numbers, quantities and vehicle details for order creation.",
+        "I can use OCR/image recognition to read the order list or identify the part. Please send the image in good lighting with all text visible."
+      ]
+    },
+    {
+      "tag": "part_number_lookup",
+      "patterns": [
+        "search by part number",
+        "part number available",
+        "do you have 291200x000",
+        "lookup sku",
+        "check this part code",
+        "oem number search",
+        "find product by code"
+      ],
+      "responses": [
+        "Please share the part number or SKU exactly as printed. I will match it with available products and compatible vehicle models.",
+        "I can search using OEM number, manufacturer part number or SKU. Send the code and required quantity."
+      ]
+    },
+    {
+      "tag": "service_booking",
+      "patterns": [
+        "book car service",
+        "need car servicing",
+        "periodic service",
+        "ac service",
+        "repair booking",
+        "insurance claim help",
+        "service appointment",
+        "garage booking"
+      ],
+      "responses": [
+        "CarTrends can help with car service enquiries such as periodic service, AC care, repairs and insurance claim support. Please share your car details, city, preferred date and issue.",
+        "Please send your vehicle model, year, current odometer reading, service type and location. I will help with service booking or connect you to the team."
+      ]
+    },
+    {
+      "tag": "return_refund_policy",
+      "patterns": [
+        "return policy",
+        "refund policy",
+        "can i return part",
+        "wrong part received",
+        "damaged item",
+        "replacement needed",
+        "exchange product",
+        "7 day return"
+      ],
+      "responses": [
+        "Please share your order ID and issue photo/video. I will check eligibility for return, replacement or refund as per CarTrends policy.",
+        "For wrong, damaged or incompatible items, please send order ID, product images, packaging images and issue details so the support team can validate it."
+      ]
+    },
+    {
+      "tag": "crm_integration",
+      "patterns": [
+        "save lead in crm",
+        "create customer profile",
+        "update crm",
+        "lead status",
+        "assign lead",
+        "customer history",
+        "show past interactions",
+        "crm integration"
+      ],
+      "responses": [
+        "I can create or update the CRM lead with customer details, vehicle profile, requirement, quote status, follow-up date and assigned sales owner.",
+        "Please share the customer's name, phone number, vehicle details and requirement. I will log it as a CRM lead and set the next follow-up."
+      ]
+    },
+    {
+      "tag": "erp_integration",
+      "patterns": [
+        "sync with erp",
+        "create sales order in erp",
+        "check erp stock",
+        "erp invoice",
+        "update inventory",
+        "push order to erp",
+        "erp integration",
+        "check customer ledger in erp"
+      ],
+      "responses": [
+        "ERP integration can handle live stock, pricing, quotation, sales order, invoice, ledger, payment and dispatch sync. Please provide the reference ID or customer details.",
+        "I can trigger ERP workflows such as stock check, quotation creation, sales order creation, invoice retrieval and ledger lookup once the required customer and item data is available."
+      ]
+    },
+    {
+      "tag": "internal_sales_support",
+      "patterns": [
+        "assign to sales person",
+        "transfer to sales team",
+        "need human support",
+        "connect me to executive",
+        "sales team help",
+        "escalate this query",
+        "manual approval needed",
+        "talk to agent"
+      ],
+      "responses": [
+        "I will escalate this to the sales team with your conversation summary, vehicle details, requirement and pending action.",
+        "Sure. I can connect you to a sales executive. Please share your name, phone number, city and the reason for escalation."
+      ]
+    },
+    {
+      "tag": "sales_team_quick_reply",
+      "patterns": [
+        "draft reply to customer",
+        "summarize customer chat",
+        "what should i reply",
+        "prepare follow up message",
+        "create whatsapp pitch",
+        "sales script",
+        "make customer response",
+        "internal note"
+      ],
+      "responses": [
+        "I can prepare a concise WhatsApp reply, customer summary, follow-up note or sales pitch. Please paste the customer conversation or requirement.",
+        "Share the customer query and desired tone. I will draft a professional response with product suggestion, price, next step and call-to-action."
+      ]
+    },
+    {
+      "tag": "analytics_reporting",
+      "patterns": [
+        "show sales report",
+        "today's leads",
+        "conversion report",
+        "pending follow ups",
+        "top selling products",
+        "stock report",
+        "payment collection report",
+        "ai analytics",
+        "dashboard summary"
+      ],
+      "responses": [
+        "I can generate analytics such as leads received, quotes created, conversion rate, top products, pending payments, ageing stock and sales team performance.",
+        "Please specify the report period: today, yesterday, this week, this month or custom dates. I will prepare a summary with key metrics and action items."
+      ]
+    },
+    {
+      "tag": "bulk_order_workshop",
+      "patterns": [
+        "workshop order",
+        "bulk spare parts",
+        "garage parts supply",
+        "dealer order",
+        "b2b pricing",
+        "i own a workshop",
+        "regular supply needed",
+        "wholesale rate"
+      ],
+      "responses": [
+        "For workshop or bulk orders, please share business name, GST number, city, part list, quantities and expected monthly requirement. I will help with B2B pricing and supply support.",
+        "CarTrends supports workshop owners with spare parts supply. Send your requirement list or upload an image, and I will prepare a quote."
+      ]
+    },
+    {
+      "tag": "supplier_onboarding",
+      "patterns": [
+        "i am a supplier",
+        "list my products",
+        "sell on cartrends",
+        "brand onboarding",
+        "supplier registration",
+        "vendor registration",
+        "manufacturer tie up",
+        "become supplier"
+      ],
+      "responses": [
+        "Thanks for your interest in supplying to CarTrends. Please share your company name, product categories, brand names, GST number, catalogue and contact details.",
+        "I can route supplier onboarding details to the relevant team. Please provide your catalogue, price list, serviceable locations and business documents."
+      ]
+    },
+    {
+      "tag": "contact_location",
+      "patterns": [
+        "contact number",
+        "customer care number",
+        "where are you located",
+        "cartrends address",
+        "email support",
+        "how to contact",
+        "call support",
+        "office location"
+      ],
+      "responses": [
+        "CarTrends support can be reached at +91 80444 75952 or support@cartrends.net. Service presence shown on the website includes Gurgaon, Delhi, Noida and Jaipur.",
+        "You can contact CarTrends by phone at +91 80444 75952 or email support@cartrends.net. Please share your query and I will help route it."
+      ]
+    },
+    {
+      "tag": "fallback",
+      "patterns": [
+        "",
+        "not sure",
+        "i don't understand",
+        "help",
+        "something else",
+        "other query",
+        "can you explain"
+      ],
+      "responses": [
+        "I can help with spare parts enquiry, recommendations, quotes, orders, stock, invoice, ledger, payment, tracking, image-based order reading, service booking and sales support. Please tell me what you need.",
+        "Please share your requirement in one line, or send your car details and part photo. I will guide you to the right next step."
+      ]
+    }
+  ]
+}
