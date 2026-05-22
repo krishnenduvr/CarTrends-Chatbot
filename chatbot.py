@@ -1,11 +1,35 @@
 import json
 import base64
+import os
 import random
 import re
 import urllib.request
 from difflib import SequenceMatcher
 
-from api import API_KEY, MODEL, OLLAMA_BASE_URL, VISION_MODEL
+
+def get_secret(name, default=""):
+    value = os.getenv(name)
+    if value:
+        return value
+
+    try:
+        import streamlit as st
+        if name in st.secrets:
+            return st.secrets[name]
+    except Exception:
+        pass
+
+    try:
+        import api
+        return getattr(api, name, default)
+    except Exception:
+        return default
+
+
+API_KEY = get_secret("OLLAMA_API_KEY") or get_secret("API_KEY")
+MODEL = get_secret("OLLAMA_MODEL", "gpt-oss:120b")
+VISION_MODEL = get_secret("OLLAMA_VISION_MODEL", "qwen3-vl:235b")
+OLLAMA_BASE_URL = get_secret("OLLAMA_BASE_URL", "https://ollama.com")
 
 
 def load_intents(path="intents.json"):
@@ -50,7 +74,7 @@ def intent_reply(message):
 
 def ai_reply(message, image_bytes=None):
     if not API_KEY:
-        return "I could not find this in my intents. Please add your API key in api.py so I can answer unknown questions."
+        return "I could not find this in my intents. Please add OLLAMA_API_KEY in Streamlit Secrets so I can answer unknown questions."
 
     user_message = {"role": "user", "content": message}
     if image_bytes:
